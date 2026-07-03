@@ -43,25 +43,25 @@ tests:
           value: DASH0_CONFIGURATION_RELOADER_IMAGE
       - equal:
           path: spec.template.spec.containers[0].env[14].value
-          value: ghcr.io/dash0hq/configuration-reloader:99.100.101
+          value: ghcr.io/au-ee/configuration-reloader:99.100.101
       - equal:
           path: spec.template.spec.containers[0].env[15].name
           value: DASH0_FILELOG_OFFSET_SYNC_IMAGE
       - equal:
           path: spec.template.spec.containers[0].env[15].value
-          value: ghcr.io/dash0hq/filelog-offset-sync:99.100.101
+          value: ghcr.io/au-ee/filelog-offset-sync:99.100.101
       - equal:
           path: spec.template.spec.containers[0].env[16].name
           value: DASH0_FILELOG_OFFSET_VOLUME_OWNERSHIP_IMAGE
       - equal:
           path: spec.template.spec.containers[0].env[16].value
-          value: ghcr.io/dash0hq/filelog-offset-volume-ownership:99.100.101
+          value: ghcr.io/au-ee/filelog-offset-volume-ownership:99.100.101
       - equal:
           path: spec.template.spec.containers[0].env[17].name
           value: DASH0_AGENT0_CONNECTOR_IMAGE
       - equal:
           path: spec.template.spec.containers[0].env[17].value
-          value: ghcr.io/dash0hq/agent0-connector:99.100.101
+          value: ghcr.io/au-ee/agent0-connector:99.100.101
       - equal:
           path: spec.template.spec.containers[0].env[18].name
           value: K8S_POD_UID
